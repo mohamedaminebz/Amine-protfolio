@@ -102,7 +102,7 @@ export const Work = ({ projects, onOpenCase }: WorkProps) => {
             <button
               type="button"
               onClick={() => setFilter("all")}
-              className="font-semibold text-brand-text underline-offset-4 hover:underline"
+              className="inline-block px-0.5 py-1.5 leading-none font-semibold text-brand-text underline-offset-4 hover:underline"
             >
               {t("v3.work.viewAll")}
             </button>

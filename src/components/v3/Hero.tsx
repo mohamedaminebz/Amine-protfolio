@@ -102,11 +102,15 @@ export const Hero = () => {
               <a
                 href={RESUME_URL}
                 download
-                className="btn btn-ghost group"
+                aria-label={t("v3.hero.resume")}
+                title={t("v3.hero.resume")}
+                className="btn btn-ghost group !px-3.5 sm:!px-5"
                 data-resume-link
               >
                 <FiDownload aria-hidden="true" className="h-4 w-4" />
-                {t("v3.hero.resume")}
+                {/* Icon-only on phones so the CTA row stays on one line
+                    above the fixed dock. */}
+                <span className="hidden sm:inline">{t("v3.hero.resume")}</span>
               </a>
               <a
                 href={socialLinks.github}
@@ -114,15 +118,17 @@ export const Hero = () => {
                 rel="noreferrer"
                 aria-label={t("v3.hero.github")}
                 title={t("v3.hero.github")}
-                className="btn btn-ghost !px-3.5"
+                className="btn btn-ghost hidden !px-3.5 min-[360px]:inline-flex"
               >
                 <FiGithub aria-hidden="true" className="h-4 w-4" />
               </a>
             </div>
 
+            {/* The mobile dock already exposes this section as its own tab,
+                so the link would only sit behind the dock on phones. */}
             <a
               href="#notes"
-              className="group mt-5 inline-flex items-center gap-2 text-sm font-medium text-muted transition-colors hover:text-ink"
+              className="group mt-4 hidden items-center gap-2 py-1.5 text-sm font-medium text-muted transition-colors hover:text-ink lg:inline-flex"
             >
               {t("v3.hero.readNotes")}
               <FiArrowRight
@@ -150,17 +156,13 @@ export const Hero = () => {
                 />
                 <div className="absolute inset-[14px] overflow-hidden rounded-full bg-surface-2">
                   <img
-                    src={asset("/images/MAB2.webp")}
+                    src={asset("/images/portrait-cutout.webp")}
                     alt={t("v21.hero.portraitAlt")}
-                    width={1119}
-                    height={1120}
+                    width={1005}
+                    height={1100}
                     loading="eager"
                     decoding="async"
-                    className="h-full w-full object-cover object-[50%_18%]"
-                  />
-                  <div
-                    aria-hidden="true"
-                    className="absolute inset-0 bg-gradient-to-t from-[#061020]/70 via-transparent to-transparent"
+                    className="h-full w-full translate-y-[4%] scale-[0.92] object-contain"
                   />
                   <div className="absolute inset-x-0 bottom-6 flex justify-center px-12">
                     <span className="inline-flex items-center gap-1.5 rounded-full bg-black/35 px-3 py-1.5 font-mono text-[10px] uppercase tracking-[0.12em] text-white backdrop-blur-md">
@@ -194,7 +196,7 @@ export const Hero = () => {
                   />
                   {floating[2]}
                 </span>
-                <span className="glass animate-float-delayed absolute -right-1 bottom-10 rounded-full px-3 py-1.5 text-[11px] font-semibold text-ink sm:-right-6">
+                <span className="glass animate-float-delayed absolute -right-1 bottom-10 max-sm:bottom-14 rounded-full px-3 py-1.5 text-[11px] font-semibold text-ink sm:-right-6">
                   <span
                     aria-hidden="true"
                     className="mr-1.5 inline-block h-1.5 w-1.5 rounded-full bg-accent"
@@ -265,7 +267,7 @@ export const Hero = () => {
           </div>
           <a
             href="#work"
-            className="group inline-flex items-center gap-2 self-start font-mono text-[10px] uppercase tracking-[0.16em] text-muted transition-colors hover:text-ink sm:self-auto"
+            className="group inline-flex items-center gap-2 self-start py-2 font-mono text-[10px] uppercase tracking-[0.16em] text-muted transition-colors hover:text-ink sm:self-auto"
           >
             {t("v3.hero.scroll")}
             <FiArrowDown

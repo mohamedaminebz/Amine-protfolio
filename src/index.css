@@ -302,7 +302,8 @@
     border-radius: 1rem;
     background: color-mix(in srgb, var(--surface-2) 55%, transparent);
     padding: 0.85rem 1rem;
-    font-size: 0.9rem;
+    /* 16px keeps iOS Safari from auto-zooming when a field gains focus. */
+    font-size: 1rem;
     color: var(--ink);
     transition:
       border-color 0.25s ease,

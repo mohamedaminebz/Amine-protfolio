@@ -167,7 +167,7 @@ export const Contact = () => {
                     <FiMail aria-hidden="true" className="h-4 w-4 shrink-0" />
                     <a
                       href={`mailto:${personalInfo.email}`}
-                      className="min-w-0 flex-1 break-all text-[13px] leading-snug underline-offset-4 hover:underline"
+                      className="min-w-0 flex-1 break-all py-1 text-[13px] leading-snug underline-offset-4 hover:underline"
                     >
                       {personalInfo.email}
                     </a>
@@ -189,7 +189,7 @@ export const Contact = () => {
                     <FiPhone aria-hidden="true" className="h-4 w-4 shrink-0" />
                     <a
                       href={`tel:${personalInfo.phone.replace(/[^\d+]/g, "")}`}
-                      className="min-w-0 flex-1 font-mono text-[13px] underline-offset-4 hover:underline"
+                      className="min-w-0 flex-1 py-1 font-mono text-[13px] underline-offset-4 hover:underline"
                     >
                       {personalInfo.phone}
                     </a>
