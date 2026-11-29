@@ -31,3 +31,9 @@ dist-ssr
 
 # Local QA / scratch
 .tmp
+
+# graphify knowledge graph (local tool outputs)
+graphify-out/
+
+# Portrait cutout source master; only the optimised .webp is shipped.
+public/images/portrait-cutout.png
