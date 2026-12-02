@@ -1519,7 +1519,7 @@ export const languages = [
 
 export const socialLinks = {
   linkedIn: "https://www.linkedin.com/in/med-amine-bouzidi",
-  github: "https://github.com/MedamineBouzidi",
+  github: "https://github.com/mohamedaminebz",
   email: "mailto:bouzidi.amine0301@gmail.com",
 };
 

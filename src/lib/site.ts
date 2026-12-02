@@ -6,7 +6,7 @@ import { asset } from "./asset";
  */
 export const RESUME_URL = asset("/cv/mohamed-amine-bouzidi-cv.pdf");
 
-export const GITHUB_PROFILE = "https://github.com/MedamineBouzidi";
+export const GITHUB_PROFILE = "https://github.com/mohamedaminebz";
 export const LINKEDIN_PROFILE = "https://www.linkedin.com/in/med-amine-bouzidi";
 
 /**
